@@ -1,0 +1,27 @@
+# Workflow
+# should have name
+# [ no indenatation required for workflow ]
+name: Hello 
+# on tells when the workflow should run (Give indenation)
+on:
+   workflow_dispatch: 
+
+
+#Jobs
+# should be inside Workflow
+# jobs tells what workflows should do , there can be one or more jobs hence we write multiple jobs.
+# job is an object so we need indentation
+jobs:
+ # 1st job (give indentation)
+  say-hello:
+    # Creates an Ephermal Container with Ubntu running 
+    runs-on : ubuntu-latest
+     # that ephemal container will have steps to excute , hence name those steps and use run : run has the commond
+    steps:
+     - name : say hello to new learning gitub actions
+       run : echo "Hello everone"
+
+#Steps
+# stpes should inside the jobs
+
+#Actions
